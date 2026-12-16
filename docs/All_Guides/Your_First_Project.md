@@ -6,7 +6,7 @@
 
 ## Step 0 — API key & demo account
 
-1. Register free at [https://mrpc.pro/signup](https://mrpc.pro/signup) and create a key at [https://mrpc.pro/my](https://mrpc.pro/my).
+1. Register free at [https://mrpc.pro/signup](https://mrpc.pro/signup?lang=en&utm_source=github&utm_medium=referral&utm_campaign=sdk_docs_signup&utm_content=javamt4_en) and create a key at [https://mrpc.pro/my](https://mrpc.pro/my).
 2. No MT4 account yet? Open a demo:
    `curl -H "APIKey: your-api-key" "https://mt4.mrpc.pro/DemoAccount/Open?server=MetaQuotes-Demo"` returns a login and password.
 

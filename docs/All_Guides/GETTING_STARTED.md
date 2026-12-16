@@ -40,7 +40,7 @@ Maven coordinates (if you build/install it locally): `pro.mrpc:mt4:1.0.0`.
 
 ## API key
 
-1. **Sign up** free at [https://mrpc.pro/signup](https://mrpc.pro/signup).
+1. **Sign up** free at [https://mrpc.pro/signup](https://mrpc.pro/signup?lang=en&utm_source=github&utm_medium=referral&utm_campaign=sdk_docs_signup&utm_content=javamt4_en).
 2. **Create a key** at [https://mrpc.pro/my](https://mrpc.pro/my) under **API Keys**.
 3. Put it in `appsettings.json` (below). `"TRIAL"` works for demo accounts.
 
